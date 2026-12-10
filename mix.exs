@@ -32,8 +32,8 @@ defmodule MixAudit.MixProject do
 
   defp deps do
     [
-      {:hex_core, "~> 0.19.0"},
-      {:yaml_elixir, "~> 2.11"},
+      {:hex_core, "~> 0.22.0"},
+      {:yaml_elixir, "~> 2.12"},
       {:jason, "~> 1.4"},
       {:ex_doc, ">= 0.0.0", only: :dev},
       {:credo_naming, "~> 2.1", only: [:dev, :test], runtime: false}

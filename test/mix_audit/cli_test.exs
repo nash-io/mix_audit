@@ -18,16 +18,16 @@ defmodule MixAudit.CLITest do
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
-             Title: Absinthe: Quadratic fragment-name uniqueness check
+             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
+             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
-             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
+             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
+             Title: Absinthe: Quadratic fragment-name uniqueness check
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
@@ -46,14 +46,6 @@ defmodule MixAudit.CLITest do
              Name: plug
              Version: 1.9.0
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
-             URL: https://osv.dev/vulnerability/EEF-CVE-2026-8468
-             Title: Unbounded buffer accumulation in multipart header parsing causes denial of service in plug
-             Severity: high (8.199999809265137)
-             First patched version: 1.15.4
-
-             Name: plug
-             Version: 1.9.0
-             Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
              URL: https://osv.dev/vulnerability/EEF-CVE-2026-56813
              Title: Cookie attribute injection in Plug.Conn.Cookies.encode/2
              Severity: low (2.0999999046325684)
@@ -70,6 +62,14 @@ defmodule MixAudit.CLITest do
              Name: plug
              Version: 1.9.0
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
+             URL: https://osv.dev/vulnerability/EEF-CVE-2026-8468
+             Title: Unbounded buffer accumulation in multipart header parsing causes denial of service in plug
+             Severity: high (8.199999809265137)
+             First patched version: 1.15.4
+
+             Name: plug
+             Version: 1.9.0
+             Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
              URL: https://osv.dev/vulnerability/GHSA-468c-vq7p-gh64
              Title: Plug: Unbounded buffer accumulation in multipart header parsing causes denial of service
              Severity: high (8.199999809265137)
@@ -78,16 +78,16 @@ defmodule MixAudit.CLITest do
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
-             Title: Absinthe: Quadratic fragment-name uniqueness check
+             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
+             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
-             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
+             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
+             Title: Absinthe: Quadratic fragment-name uniqueness check
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
@@ -104,16 +104,16 @@ defmodule MixAudit.CLITest do
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
-             Title: Absinthe: Quadratic fragment-name uniqueness check
+             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
+             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
-             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
+             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
+             Title: Absinthe: Quadratic fragment-name uniqueness check
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
@@ -132,14 +132,6 @@ defmodule MixAudit.CLITest do
              Name: plug
              Version: 1.9.0
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
-             URL: https://osv.dev/vulnerability/EEF-CVE-2026-8468
-             Title: Unbounded buffer accumulation in multipart header parsing causes denial of service in plug
-             Severity: high (8.199999809265137)
-             First patched version: 1.15.4
-
-             Name: plug
-             Version: 1.9.0
-             Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
              URL: https://osv.dev/vulnerability/EEF-CVE-2026-56813
              Title: Cookie attribute injection in Plug.Conn.Cookies.encode/2
              Severity: low (2.0999999046325684)
@@ -156,6 +148,14 @@ defmodule MixAudit.CLITest do
              Name: plug
              Version: 1.9.0
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
+             URL: https://osv.dev/vulnerability/EEF-CVE-2026-8468
+             Title: Unbounded buffer accumulation in multipart header parsing causes denial of service in plug
+             Severity: high (8.199999809265137)
+             First patched version: 1.15.4
+
+             Name: plug
+             Version: 1.9.0
+             Lockfile: /Users/rscheff/Projects/mix_audit/test/support/mix.lock
              URL: https://osv.dev/vulnerability/GHSA-468c-vq7p-gh64
              Title: Plug: Unbounded buffer accumulation in multipart header parsing causes denial of service
              Severity: high (8.199999809265137)
@@ -164,16 +164,16 @@ defmodule MixAudit.CLITest do
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
-             Title: Absinthe: Quadratic fragment-name uniqueness check
+             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
+             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
              Name: absinthe
              Version: 1.4.16
              Lockfile: /Users/rscheff/Projects/mix_audit/test/support/apps/bar/mix.lock
-             URL: https://osv.dev/vulnerability/EEF-CVE-2026-43967
-             Title: Quadratic fragment-name uniqueness check causes denial of service in absinthe
+             URL: https://osv.dev/vulnerability/GHSA-9mhv-8h52-q7q2
+             Title: Absinthe: Quadratic fragment-name uniqueness check
              Severity: high (8.699999809265137)
              First patched version: 1.10.2
 
