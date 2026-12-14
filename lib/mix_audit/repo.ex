@@ -3,7 +3,8 @@ defmodule MixAudit.Repo do
 
   @spec put_advisories([Dependency.t()]) :: [Dependency.t()]
   def put_advisories(dependencies) do
-    hex_config = :hex_core.default_config()
+    {:ok, key_lists, _} = :hex_repo.update_key_lists(:hex_core.default_config())
+    hex_config = Map.put(:hex_core.default_config(), :repo_key_lists, key_lists)
 
     Enum.map(dependencies, fn %Dependency{} = dependency ->
       {:ok, {200, _, %{releases: releases} = result}} = :hex_repo.get_package(hex_config, dependency.package)
@@ -35,7 +36,7 @@ defmodule MixAudit.Repo do
           }
         end)
 
-      %{dependency | advisories: release_advisories}
+      %{dependency | advisories: Enum.sort_by(release_advisories, & &1.id)}
     end)
   end
 
